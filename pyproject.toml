@@ -1,0 +1,12 @@
+[project]
+name = "asyncpg-opentelemetry-prepared-statements-mre"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "asyncpg>=0.31.0",
+    "opentelemetry-instrumentation-asyncpg>=0.62b1",
+    "opentelemetry-sdk>=1.41.1",
+    "sqlalchemy[asyncio]>=2.0.49",
+]
